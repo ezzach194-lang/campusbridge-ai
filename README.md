@@ -129,8 +129,6 @@ The AI then:
 
 # Screenshots
 
-Add at least three screenshots of the application.
-
 ### Home Page
 
 ![Home Page](home.png)
@@ -150,7 +148,7 @@ Add at least three screenshots of the application.
 1. Clone the repository.
 
 ```bash
-git clone https://github.com/ezzach194-lang/campusbridge-ai-1-
+git clone https://github.com/ezzach194-lang/campusbridge-ai
 ```
 
 2. Navigate to the project folder.
@@ -181,7 +179,7 @@ npm run dev
 
 **Project name:** CampusBridge AI
 
-**GitHub Repository**: https://github.com/ezzach194-lang/campusbridge-ai-1-
+**GitHub Repository**: https://github.com/ezzach194-lang/campusbridge-ai
 
 ---
 
