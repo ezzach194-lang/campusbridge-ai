@@ -1,0 +1,8 @@
+{
+  "name": "Remix CampusBridge AI",
+  "description": "AI-powered opportunity discovery and evaluation platform helping students compare scholarships, internships, and programs against their personal profile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

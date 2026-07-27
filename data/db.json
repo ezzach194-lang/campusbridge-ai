@@ -1,0 +1,23 @@
+{
+  "profile": {
+    "id": "6bedc3bd-f16e-4e91-a4c7-aab22da8761f",
+    "name": "Amina Khan",
+    "country": "Pakistan",
+    "educationLevel": "Undergraduate",
+    "fieldOfStudy": "Computer Science",
+    "skills": [
+      "Python",
+      "TypeScript",
+      "React",
+      "Machine Learning"
+    ],
+    "interests": [
+      "AI Research",
+      "Global Scholarships"
+    ],
+    "careerGoals": "AI Engineer building international education platforms",
+    "createdAt": "2026-07-25T17:50:32.331597+00:00",
+    "updatedAt": "2026-07-26T05:35:19.959Z"
+  },
+  "opportunities": []
+}

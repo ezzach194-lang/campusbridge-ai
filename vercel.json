@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/api/opportunities/:id/status", "destination": "/api/opportunities/[id]/status" },
+    { "source": "/api/opportunities/:id", "destination": "/api/opportunities/[id]" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}
