@@ -6,7 +6,7 @@
 
 CampusBridge AI solves this problem by analyzing any opportunity based on a student's profile, including their education level, skills, interests, career goals, and citizenship. The AI provides a compatibility score, explains why the opportunity matches (or doesn't), highlights missing requirements, and recommends the next steps.
 
-**Live Demo:** https://campusbridge-ai-1.vercel.app/
+**Live Demo:** https://campusbridge-ai-two.vercel.app/
 
 ---
 
