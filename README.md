@@ -148,13 +148,13 @@ The AI then:
 1. Clone the repository.
 
 ```bash
-git clone https://github.com/ezzach194-lang/campusbridge-ai
+git clone https://github.com/ezzach194-lang/campusbridge-ai.git
 ```
 
 2. Navigate to the project folder.
 
 ```bash
-cd CampusBridge-AI
+cd campusbridge-ai
 ```
 
 3. Install the required dependencies.
